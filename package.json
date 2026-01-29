@@ -1,0 +1,14 @@
+{
+  "name": "wallet-tracker-bot",
+  "version": "1.0.0",
+  "description": "Discord bot for tracking Ethereum wallet transactions",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "alchemy-sdk": "^3.1.2",
+    "sqlite3": "^5.1.7"
+  }
+}
